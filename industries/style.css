@@ -1,0 +1,27 @@
+
+    :root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#142331;background:#f3f5f7;line-height:1.55;color-scheme:light}
+    *{box-sizing:border-box}body{margin:0}a{color:#1454a0;text-underline-offset:3px}button,input,select,textarea{font:inherit}
+    .wrap{width:min(100% - 40px,920px);margin:auto}header{background:#fff;border-bottom:1px solid #d6dfe7}nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:80px}
+    .brand{font-size:24px;font-weight:800;letter-spacing:-.05em;text-decoration:none;color:#142331}.lang{background:#fff;color:#294057;border:1px solid #b5c3d0;padding:10px 16px;border-radius:8px;cursor:pointer;min-height:46px}
+    main{padding:52px 0 64px}.intro{max-width:760px;margin-bottom:32px}.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#46637b;margin:0 0 14px}
+    h1{font-size:clamp(30px,5vw,47px);line-height:1.12;letter-spacing:-.04em;margin:0 0 20px;font-weight:750}h2{font-size:25px;line-height:1.25;margin:0 0 16px}.intro p:last-child{font-size:18px;color:#42596b;margin-bottom:0}
+    .panel{background:#fff;border:1px solid #d6dfe7;border-radius:14px;padding:32px}.field{margin-bottom:24px}.row{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    label{display:block;font-weight:650;margin-bottom:8px}.hint{font-size:14px;color:#4b6173;margin:7px 0 0}input,select,textarea{width:100%;border:1px solid #aebdca;border-radius:7px;background:#fff;color:#142331;padding:12px;min-height:50px}
+    textarea{resize:vertical;min-height:130px}input::placeholder,textarea::placeholder{color:#617484}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #1464c4;outline-offset:3px}
+    .primary{display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:8px;background:#1454a0;color:#fff;min-height:52px;padding:12px 22px;font-weight:700;text-decoration:none;cursor:pointer}.primary:hover{background:#0d417f}
+    .secondary{display:inline-flex;justify-content:center;align-items:center;min-height:52px;padding:11px 20px;border:1px solid #aebdca;border-radius:8px;color:#142331;background:#fff;cursor:pointer;font-weight:650}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.note{font-size:14px;color:#4b6173;margin:16px 0 0}.result{margin-top:24px;scroll-margin-top:24px}.result textarea{min-height:300px;line-height:1.6}.status{min-height:26px;margin:12px 0 0;font-weight:600;color:#1454a0}
+    footer{border-top:1px solid #d6dfe7;padding:24px 0;background:#fff}footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between;font-size:14px}button[hidden],section[hidden]{display:none}
+    @media(max-width:600px){main{padding-top:32px}.panel{padding:22px}.row{grid-template-columns:1fr;gap:0}.actions>*{width:100%}.wrap{width:calc(100% - 32px)}}
+  
+ .skip{position:absolute;left:20px;top:-100px;background:white;padding:14px;z-index:5}.skip:focus{top:12px}
+ .section{margin:28px 0}.section li{margin:10px 0}.section ol,.section ul{padding-left:24px}
+ .context{color:#42596b;max-width:76ch}.intro .context{font-size:17px}.kicker{font-size:14px;color:#46637b}
+ .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}.card{background:white;border:1px solid #d6dfe7;border-radius:12px;padding:24px;min-width:0}
+ .card h2{font-size:22px}.card p{color:#42596b}.card a{display:inline-flex;align-items:center;min-height:48px;font-weight:650}
+ .panel p:last-child{margin-bottom:0}.lang{text-decoration:none;display:inline-flex;align-items:center;min-height:48px}
+ .breadcrumbs{display:flex;flex-wrap:wrap;gap:12px;padding:20px 0 0}.note{overflow-wrap:anywhere}legend{font-size:24px;font-weight:700;margin-bottom:16px}
+ fieldset{margin:0;padding:0;border:0;min-width:0}textarea{min-height:100px}#goal{min-height:140px}#message{min-height:400px}
+ .error{color:#a12716;font-weight:650}p:empty{display:none}.error[hidden],.card[hidden],#no-results[hidden]{display:none}
+ @media(max-width:700px){.cards{grid-template-columns:1fr}.wrap{width:calc(100% - 40px)}.card{padding:22px}}
+ @media print{header,.breadcrumbs,form,.actions,footer,.skip{display:none}main{padding:0}.panel{border:0;padding:0}.result textarea{border:0}}
